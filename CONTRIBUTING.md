@@ -16,4 +16,4 @@
 2. Run `python3 scripts/check_awesome.py` and include the output in your pull request.
 3. Open a pull request against `main`. A maintainer opens each new link before merging.
 
-Organization-wide rules: [ORG-RULES.md](https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md).
+Organization-wide rules: [ORG-RULES.md](https://github.com/build-on-blood/.github).
