@@ -1,0 +1,7 @@
+# awesome-blood
+
+> Curated list of Blood programming language repositories, tools, and resources, maintained by Build on Blood.
+
+- [README.md](https://github.com/build-on-blood/awesome-blood/blob/main/README.md): the list.
+- [CONTRIBUTING.md](https://github.com/build-on-blood/awesome-blood/blob/main/CONTRIBUTING.md): entry rules.
+- scripts/check_awesome.py: offline structure and link-allowlist checker. Add --online to also request each URL.

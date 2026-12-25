@@ -1,0 +1,15 @@
+{
+  "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
+  "verified_links": [
+    "https://github.com/anomalyco/blood",
+    "https://github.com/build-on-blood",
+    "https://github.com/build-on-blood/blood-factory",
+    "https://github.com/build-on-blood/.github",
+    "https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md",
+    "https://github.com/build-on-blood/blood-skills",
+    "https://github.com/build-on-blood/blood-cages",
+    "https://github.com/build-on-blood/blood-bench",
+    "https://github.com/vixhal-baraiya/microgpt-blood"
+  ],
+  "staged_not_yet_published": []
+}
