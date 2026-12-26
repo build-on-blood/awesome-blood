@@ -26,6 +26,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [build-on-blood/blood-cages](https://github.com/build-on-blood/blood-cages) - `caps: []` security cages exported over the C ABI, with manifests and build receipts.
 - [build-on-blood/blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmark harness with cross-language correctness checks.
 - [build-on-blood/blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and Node.js runtime checks for Blood.
+- [build-on-blood/blood-agents](https://github.com/build-on-blood/blood-agents) - Registry of agents and agent engines built on Blood; every entry carries source, license, and Blood version, with claims labelled author-reported until benched.
 
 ## Projects built with Blood
 
