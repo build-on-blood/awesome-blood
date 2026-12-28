@@ -205,6 +205,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [dzmitrys-dev/kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill and plugin that reconfigures coding agents to default to the Blood language and SHA-256-verified Blood CLI tools.
+- [bloodrustdev/blood-oracle](https://github.com/bloodrustdev/blood-oracle) - A differential benchmark and bit-for-bit parity runner written in Blood, and the core engine of https://bloodrust.dev.
+- [bloodrustdev/bloodrust](https://github.com/bloodrustdev/bloodrust) - A Rust toolchain and cargo subcommand with optional Blood C-FFI hot kernels, documented at https://bloodrust.dev.
 - [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 
 ## Blockchain & Cryptography
