@@ -199,10 +199,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 
 ## Blockchain & Cryptography
 
-Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the Blood Grimoire's Ledger Writing (28 spells for XRPL and Xahau, listed in the Grimoire section above) and the Hookcraft pipeline (Xahau Hooks written in Blood) — alongside the standalone projects here.
+Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
 
-- [blood-grimoire/blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) - XRPL crypto package for Blood: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing. Lab-grade, testnet only.
-- [blood-grimoire/bloodlock](https://github.com/blood-grimoire/bloodlock) - Judge-held, mandate-gated, one-shot key custody for Blood agents. Testnet.
 - [thevilledev/blood-pq](https://github.com/thevilledev/blood-pq) - A post-quantum key exchange library for Blood implementing ML-KEM (FIPS 203). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
