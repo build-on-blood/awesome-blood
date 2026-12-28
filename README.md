@@ -12,6 +12,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [Build on Blood organization](#build-on-blood-organization)
 - [Blood Grimoire — Mike Mingucci (Terramike)](#blood-grimoire--mike-mingucci-terramike)
 - [Projects built with Blood](#projects-built-with-blood)
+- [Blockchain & Cryptography](#blockchain--cryptography)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -185,8 +186,6 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Siyfion/coagula](https://github.com/Siyfion/coagula) - An API workbench written in Blood with a CLI and desktop GUI. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [hex248/BloodFin](https://github.com/hex248/BloodFin) - A native Jellyfin client for Linux, macOS, and Windows written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [Drdruide/manette](https://github.com/Drdruide/manette) - A macOS task manager written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
-- [thevilledev/blood-pq](https://github.com/thevilledev/blood-pq) - A post-quantum key exchange library for Blood implementing ML-KEM (FIPS 203). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
-- [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [GNTI-X/hema](https://github.com/GNTI-X/hema) - A native Blood and C99 video, whiteboard, and 3D media tool. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [dyxushuai/agy-blood](https://github.com/dyxushuai/agy-blood) - A native Blood rewrite of the agy-dart Antigravity plugin with MCP servers and hooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [sxndmxn/pineal](https://github.com/sxndmxn/pineal) - A Hyprland screen brightness and color temperature daemon written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
@@ -197,9 +196,18 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [DhanushNehru/bodydouble](https://github.com/DhanushNehru/bodydouble) - A local development mock binary written in Blood standing in for Redis, S3, mail, and webhooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+
+## Blockchain & Cryptography
+
+Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the Blood Grimoire's Ledger Writing (28 spells for XRPL and Xahau, listed in the Grimoire section above) and the Hookcraft pipeline (Xahau Hooks written in Blood) — alongside the standalone projects here.
+
+- [blood-grimoire/blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) - XRPL crypto package for Blood: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing. Lab-grade, testnet only.
+- [blood-grimoire/bloodlock](https://github.com/blood-grimoire/bloodlock) - Judge-held, mandate-gated, one-shot key custody for Blood agents. Testnet.
+- [thevilledev/blood-pq](https://github.com/thevilledev/blood-pq) - A post-quantum key exchange library for Blood implementing ML-KEM (FIPS 203). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
-- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 
 ## Contributing
 
