@@ -417,6 +417,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [DiegoCraft26/blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generates Blood bindings from C headers and checks hand-written bindings against the C declarations.
 
 - [z99wE/BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, and CI release validation (MIT).
+- [rbalage/bloodbank](https://github.com/rbalage/bloodbank) - A public library and CLI for Bloodshot community listings — films, packages, skills, looks and guides — with a web catalog at bloodbank.top. Added by rbalage · 2026-12-29 · source: the repo README.
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
