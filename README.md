@@ -405,7 +405,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Zul-Qarnain/blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors. MIT. · Added by Zul-Qarnain · 2026-12-28 · source: the repo README.
 - [v2nt/bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability. · Added by @v2nt · 2026-12-29 · source: the repo README.
 - [Foosballfan/fake-blood](https://github.com/Foosballfan/fake-blood) - A fake data generator written in Blood, with a permission-free library and a CLI that writes CSV, JSON, and SQL and fills databases from `CREATE TABLE` schemas. MIT. · Added by Foosballfan · 2026-12-29 · source: the repo README.
-- [ruiribeiro04/sinewkit](https://github.com/ruiribeiro04/sinewkit) - Android-first native UI library for Blood with per-frame transforms, gesture handling, document storage and HTTP streaming (MIT). Added by ruiribeiro04 · 2026-12-29 · source: the repo README.
+- [ruiribeiro04/sinewkit](https://github.com/ruiribeiro04/sinewkit) - Android-first native UI library for Blood with per-frame transforms, gesture handling, document storage and HTTP streaming. MIT. · Added by ruiribeiro04 · 2026-12-29 · source: the repo README.
 
 ## Blockchain & Cryptography
 
