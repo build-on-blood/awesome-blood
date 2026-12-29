@@ -362,6 +362,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [ShareX/ShareX-Blood](https://github.com/ShareX/ShareX-Blood) - Standalone ShareX tool binaries written in the Blood programming language. Added by Bloodhound · 2026-12-27 · source: x:@mcored.
 - [slashml/blood-web](https://github.com/slashml/blood-web) - A documentation server written in Blood that serves HTML and Markdown at the same URL based on the HTTP Accept header.
 - [PranshuBasak/Traylit](https://github.com/PranshuBasak/Traylit) - A Windows tray app written in Blood with sixty small image, video, audio, text and file tools.
+- [CyrisXD/blood-tank](https://github.com/CyrisXD/blood-tank) - A tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the screen, controller and speakers.
+
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
