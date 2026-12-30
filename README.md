@@ -488,6 +488,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 
 - [galfrevn/typ0](https://github.com/galfrevn/typ0) - The smallest terminal coding agent, written in Blood. A roughly 300 KB single binary with built-in tools, skills, MCP support and sandboxing, working with any model provider. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [getbloodfrost/bloodfrost](https://github.com/getbloodfrost/bloodfrost) - An OpenAI-compatible LLM gateway written in Blood. Clean-room, zero-dependency, single binary with streaming, failover, virtual keys and budgets. Added by Ace Muse · 2026-12-30 · source: Bloodhound sweep.
+- [ChargingTrex/agent-diff](https://github.com/ChargingTrex/agent-diff) - Pure-Blood zero-FFI structural and line diff checker, error spotter, root-cause tracer, and Git worktree conflict detector for coding agents (MIT). Added by ChargingTrex · 2026-12-30 · source: the repo README.
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
