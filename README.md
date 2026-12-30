@@ -458,6 +458,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood. No Linux source inside. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 - [deadframes](https://github.com/beausterling/deadframes) - Find the old render frames eating your disk. Read-only CLI, written in Blood. Added by Ace Muse · 2026-12-30 · source: the repo README.
+- [blood-labs/blood-dav](https://github.com/blood-labs/blood-dav) - Experimental WebDAV server written in Blood for testing sync clients with disposable files in memory or on disk. Added by eonist · 2026-12-30 · source: the repo README.
 
 ## Blockchain & Cryptography
 
