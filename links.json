@@ -339,7 +339,7 @@
     "https://github.com/elcoosp/clot",
     "https://github.com/elcoosp/glotte",
     "https://github.com/elie222/blood-mail",
-        "https://github.com/KillianDoubre/blood-drop",
+    "https://github.com/KillianDoubre/blood-drop",
     "https://github.com/one-aalam/sanguine",
     "https://github.com/alexeira/bloodcast",
     "https://github.com/lesliesrussell/born",
@@ -378,7 +378,7 @@
     "https://github.com/cyriltovena/leech",
     "https://github.com/bikinmotion/bloodmotion",
     "https://github.com/vincentkoc/blood-anything",
-        "https://github.com/DevModee/BloodVault",
+    "https://github.com/DevModee/BloodVault",
     "https://github.com/archodev/saucer",
     "https://github.com/Dafenxz0/blooddesk",
     "https://github.com/s-kris/transfuse",
@@ -438,7 +438,8 @@
     "https://github.com/SyedMuzamilM/bgit",
     "https://github.com/firecrawl/firecrawl-blood",
     "https://github.com/FernandoX7/blood-i18n",
-    "https://github.com/mubarakmarafa/vessel"
+    "https://github.com/mubarakmarafa/vessel",
+    "https://github.com/Saie12/blood-embedded"
   ],
   "staged_not_yet_published": []
 }
