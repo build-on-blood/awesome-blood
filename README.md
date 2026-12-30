@@ -470,6 +470,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [nearbycoder/bloodcraft](https://github.com/nearbycoder/bloodcraft) - A sandbox game of blocks written in Blood, with survival and creative modes, multiplayer, plugins that load while you play, and AI companions. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [UPSLN/BloodCraft](https://github.com/UPSLN/BloodCraft) - A pure-Blood reimplementation of the SolidCraft parametric modeller. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [ctkqiang/tinyblood](https://github.com/ctkqiang/tinyblood) - An embedded firmware toolkit written in Blood, with per-line memory profiling and hardware telemetry. Added by Bloodhound · 2026-12-30 · source: the repo README.
+- [jardous/ashkit](https://github.com/jardous/ashkit) - A Linux CLAP and LV2 drum instrument that synthesizes each MIDI strike in Blood using oscillators, resonators and filtered noise. Added by jardous · 2026-12-30 · source: the repo README.
 
 ## Blockchain & Cryptography
 
