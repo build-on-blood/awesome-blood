@@ -466,6 +466,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [FernandoX7/blood-i18n](https://github.com/FernandoX7/blood-i18n) - A pure-Blood internationalization and Unicode library: MessageFormat 2.0, CLDR plural rules, currencies and collation, with a zero-import WebAssembly core. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [mubarakmarafa/vessel](https://github.com/mubarakmarafa/vessel) - A node-based motion graphics editor written in Blood for Apple Silicon Macs: wire audio, typing and agent activity into live visuals, with MCP tools and a companion agent skill. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [bloodhq/litestream](https://github.com/bloodhq/litestream) - Blitestream: an independent Blood implementation of Litestream-style SQLite replication. Copies a live SQLite database to a folder or an S3 bucket and restores it; copies share Litestream 0.5's format, so either tool can restore the other's. MIT. Needs Blood 0.0.25. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
+- [codeceptjs/bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included. Added by DavertMik · 2026-12-30 · source: the repo README.
 
 ## Blockchain & Cryptography
 

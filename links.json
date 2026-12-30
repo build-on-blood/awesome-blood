@@ -440,7 +440,8 @@
     "https://github.com/firecrawl/firecrawl-blood",
     "https://github.com/FernandoX7/blood-i18n",
     "https://github.com/mubarakmarafa/vessel",
-    "https://github.com/bloodhq/litestream"
+    "https://github.com/bloodhq/litestream",
+    "https://github.com/codeceptjs/bloodcept"
   ],
   "staged_not_yet_published": []
 }
