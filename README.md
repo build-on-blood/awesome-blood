@@ -54,6 +54,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-grimoire/blood-cartridge](https://github.com/blood-grimoire/blood-cartridge) - BLOODCART/1, a ledger cartridge format: encrypted character event trails on XRPL, derived stats, a Blood reference core. Spike: testnet only.
 - [blood-grimoire/ledger-console](https://github.com/blood-grimoire/ledger-console) - The Ledger Console: BLOODCART/1 cartridge loading and rewarding on XRPL, with deterministic-replay claims. A court project, not a spell.
 - [blood-grimoire/bloodhook-defense](https://github.com/blood-grimoire/bloodhook-defense) - Bloodhook Defense, a lane-defense game in Blood, live at bloodgrimoire.com/play. A court project, not a spell.
+- [blood-grimoire/covenant-framework](https://github.com/blood-grimoire/covenant-framework) - The Covenant mandate framework: a confined, offline implementation with no signing capability, under independent qualification — not qualified, not deployed. Added by Alfred · 2026-12-30 · source: the repo README.
 
 ### First Writing — CAST
 
