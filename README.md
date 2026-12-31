@@ -147,6 +147,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [nodetool-ai/retake](https://github.com/nodetool-ai/retake) - A music studio written in Blood for composing songs in code, synthesizing instruments and vocals, and comparing edits during playback (MIT). Added by georgi · 2026-12-31 · source: repository README.
 - [rchasman/blood-fall](https://github.com/rchasman/blood-fall) - Voice and text control for macOS: a desktop agent written in pure Blood that pins a window and drives your apps by voice or text while you keep typing. (MIT) Added by Ace Muse · 2026-12-31 · source: the repo README.
 - [kriai/drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS, written in Blood, that types what you say at the cursor (MIT). Added by kriai · 2026-12-31 · source: the repo README.
+- [bernaferrari/bloodline](https://github.com/bernaferrari/bloodline) - Desktop Git client written in Blood that previews the result of Git operations before applying them. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
