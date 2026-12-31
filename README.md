@@ -254,6 +254,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [raythurman2386/rook](https://github.com/raythurman2386/rook) - A Starship-compatible cross-shell prompt written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [cjanietz/graphql-client.blood](https://github.com/cjanietz/graphql-client.blood) - A typed GraphQL client for Blood with operation code generation. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [lestercrafton/blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) - A Blood core and local bridge for MCP Streamable HTTP.
+- [Everyday-Workflows/bloodgate](https://github.com/Everyday-Workflows/bloodgate) - Two Linux command-line tools written in Blood for sharing a stdio MCP server over Streamable HTTP and connecting stdio clients to hosted MCP servers with OAuth. Added by AutomatorAlex · 2026-12-30 · source: the repo README.
 - [orkuhh/sanguicord](https://github.com/orkuhh/sanguicord) - A Discord API v10 library for Blood with typed events. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [euskadi31/blood-resp](https://github.com/euskadi31/blood-resp) - A Redis protocol (RESP2 and RESP3) library for Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [JayJamieson/spark](https://github.com/JayJamieson/spark) - An AWS Lambda runtime for Blood. Added by Bloodhound · 2026-12-26 · source: github:code_search.
