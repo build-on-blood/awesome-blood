@@ -152,6 +152,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [forrestsweet/pastewarden](https://github.com/forrestsweet/pastewarden) - An AI-assisted clipboard safety scanner written in Blood that reports credential-shaped tokens, dangerous shell pipelines, oversized input, and address swaps without persisting clipboard contents. MIT. Added by forrestsweet · 2026-12-31 · source: the repo README.
 - [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) - A native macOS disk utility and computing interface, written in Blood and drawn with WebGPU, that shows Git repositories, dependencies, and coding agent activity as cells. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [bernaferrari/bloodwire](https://github.com/bernaferrari/bloodwire) - Digital circuit editor and simulator written in Blood, with logic gates, truth tables, and step-by-step CPU simulation. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [ogentoai/bloodseo](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt in Blood: keyword research, rank tracking, backlinks, site audits and AI visibility for people and for agents over MCP, with paid data from treg.to. Added by advany · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
