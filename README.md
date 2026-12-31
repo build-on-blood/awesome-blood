@@ -335,6 +335,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ArnoudK/artery](https://github.com/ArnoudK/artery) - A 3D game engine in Blood for the desktop and for WebGPU in the browser. Added by Bloodhound · 2026-12-27 · source: github:code_search.
 - [96Ems/SANG](https://github.com/96Ems/SANG) - A 2.5D and 3D game engine library written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
 - [kevmok/myaku](https://github.com/kevmok/myaku) - A 2D and 3D native game engine in Blood on SDL3 GPU. Added by Bloodhound · 2026-12-27 · source: github:search.
+- [nodetool-ai/bloodrush](https://github.com/nodetool-ai/bloodrush) - A 2D and 3D game engine written in Blood with fixed-step physics, deterministic replay, and rewindable simulation. Added by georgi · 2026-12-31 · source: repository README.
 - [cookielab/botel](https://github.com/cookielab/botel) - An OpenTelemetry collector for agents, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
 - [withyoungblood/youngblood](https://github.com/withyoungblood/youngblood) - A backend, native apps, an API and an MCP agent framework, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
 - [wlkr-si/bgit](https://github.com/wlkr-si/bgit) - Git's everyday commands in Blood, with large reads split across CPU cores. Added by Bloodhound · 2026-12-27 · source: github:code_search.
