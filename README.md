@@ -644,6 +644,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [z99wE/BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers (MIT). Added by z99wE · 2026-12-31 · source: repo README.
 - [shramanb113/tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list. Added by shramanb113 · 2026-12-31 · source: the repo README.
 - [lazy9sascha/contract-as-a-code](https://github.com/lazy9sascha/contract-as-a-code) - CLI that locks the `requires`, `ensures`, types and helper functions in Blood code after the owner accepts them, and blocks a change to them. Written in Rust; the Blood support is experimental. MIT. Added by lazy9sascha · 2026-12-31 · source: the repo README.
+- [caionunespn/rubrica](https://github.com/caionunespn/rubrica) - A component catalog for Blood Native, with stories written in Blood. The page of the catalog is in Blood and the command is in JavaScript. MIT. Added by caionunespn · 2026-12-31 · source: the repo README.
 
 ## Contributing
 
