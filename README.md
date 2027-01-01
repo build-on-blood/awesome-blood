@@ -644,6 +644,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [needle-tools/blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) - Blood packages for reading, editing, validating, compressing, and writing glTF, with separate codecs for 3D model, material, and texture formats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [TechDev009/blood-plasma](https://github.com/TechDev009/blood-plasma) - Copy-in UI components, charts, and icons for the Blood language targeting native and WebAssembly (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 - [TechDev009/bloodydb](https://github.com/TechDev009/bloodydb) - Agent memory database with byte-compatible Rust and Blood engines (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
+- [doable-team/hookvein](https://github.com/doable-team/hookvein) - Webhook inbox for local development, with the client written in Blood: a public URL forwards to localhost, and requests are saved in local SQLite for replay. Early version with unaudited TLS, for development only. MIT. Added by mrbeandev · 2027-01-01 · source: the repo README.
 
 ## Blockchain & Cryptography
 
