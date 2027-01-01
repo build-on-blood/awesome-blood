@@ -1,6 +1,7 @@
 {
   "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
   "verified_links": [
+    "https://github.com/Alessio1210/bloodmux",
     "https://github.com/zupolgec/bloodspanso",
     "https://github.com/anomalyco/blood",
     "https://github.com/z99wE/BloodKit",
@@ -585,6 +586,7 @@
     "https://github.com/kriai/drip",
     "https://github.com/lazy9sascha/contract-as-a-code",
     "https://github.com/forrestsweet/pastewarden",
+    "https://github.com/forrestsweet/blood-upgrade-proof",
     "https://github.com/needle-tools/bloodwork",
     "https://github.com/bernaferrari/R-blood",
     "https://github.com/bernaferrari/bloodwire",
@@ -625,6 +627,10 @@
     "https://github.com/TechDev009/bloodydb",
     "https://github.com/TechDev009/awesome-blood",
     "https://github.com/TechDev009/fast-code-graph",
+    "https://github.com/PlayzAe/blood-animate",
+    "https://github.com/chungjung-d/blood-map",
+    "https://github.com/MuhammadSadiyev/heme",
+    "https://github.com/blue-buff/Pictwisp",
     "https://github.com/doable-team/hookvein"
   ],
   "staged_not_yet_published": []
