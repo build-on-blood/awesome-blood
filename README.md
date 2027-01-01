@@ -168,6 +168,9 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ribelo/pnyx](https://github.com/ribelo/pnyx) - Scrollable tiling Wayland compositor for Linux, written in Blood on top of bwl, with separate Agent Worlds and concurrent input seats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) - Monitoring server written in Blood, modeled on Grafana, with dashboards, queries, and alerts in one program. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [Mouhand-Kaddo/bloodclicker](https://github.com/Mouhand-Kaddo/bloodclicker) - An auto-clicker for Windows and Linux with a window and a command line, written in Blood with C for system input. MIT. Added by Mouhand-Kaddo · 2027-01-01 · source: the repo README.
+- [santhoshkammari/bloodsheet](https://github.com/santhoshkammari/bloodsheet) - Native Linux spreadsheet that opens CSV, XLSX and Parquet files. Added by santhoshkammari · 2027-01-01 · source: the repo README.
+- [santhoshkammari/bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Offline English push-to-talk dictation for Linux on X11, with speech recognition on the CPU. Added by santhoshkammari · 2027-01-01 · source: the repo README.
+- [santhoshkammari/bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) - Web browser for Linux with built-in ad blocking, based on Hemoglobin. Added by santhoshkammari · 2027-01-01 · source: the repo README.
 
 ## Projects built with Blood
 
