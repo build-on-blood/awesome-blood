@@ -1,6 +1,7 @@
 {
   "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
   "verified_links": [
+    "https://github.com/Alessio1210/bloodmux",
     "https://github.com/zupolgec/bloodspanso",
     "https://github.com/anomalyco/blood",
     "https://github.com/z99wE/BloodKit",
