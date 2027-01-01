@@ -648,6 +648,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [TechDev009/bloodydb](https://github.com/TechDev009/bloodydb) - Agent memory database with byte-compatible Rust and Blood engines (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 - [chungjung-d/blood-map](https://github.com/chungjung-d/blood-map) - A map renderer for MapLibre styles, written from scratch in Blood, that draws on the CPU to a PNG or a native window (MIT). Added by chungjung-d · 2027-01-01 · source: the repo README.
 - [MuhammadSadiyev/heme](https://github.com/MuhammadSadiyev/heme) - Full-stack framework for Blood with 30 zero-FFI Wasm-ready packages, auth, admin exports, SSE live patches, SQL queues, and a CLI (MIT). Added by MuhammadSadiyev · 2027-01-01 · source: the repo README.
+- [doable-team/hookvein](https://github.com/doable-team/hookvein) - Webhook inbox for local development, with the client written in Blood: a public URL forwards to localhost, and requests are saved in local SQLite for replay. Early version with unaudited TLS, for development only. MIT. Added by mrbeandev · 2027-01-01 · source: the repo README.
 
 ## Blockchain & Cryptography
 
