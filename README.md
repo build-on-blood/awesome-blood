@@ -699,6 +699,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [forrestsweet/blood-upgrade-proof](https://github.com/forrestsweet/blood-upgrade-proof) - An AI-assisted Python CLI that records separate as-shipped and disposable upgrade-trial evidence for Blood projects. MIT. Added by forrestsweet · 2027-01-01 · source: the repo README.
 - [blue-buff/Pictwisp](https://github.com/blue-buff/Pictwisp) - Screenshot review CLI for coding agents with a Blood comparison engine, before-and-after crops, JSON summaries, and offline HTML reports. Added by blue-buff · 2027-01-01 · source: the repo README.
 - [Lior-Altarescu/bloodtest](https://github.com/Lior-Altarescu/bloodtest) - A Blood CLI that replays recorded AI answers and checks for regressions in CI. Added by Lior-Altarescu · 2027-01-01 · source: the repo README.
+- [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Added by yashdesigncode · 2027-01-01 · source: bloodbuilds.com.
 
 ## Contributing
 
