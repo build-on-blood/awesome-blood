@@ -694,6 +694,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - Curated index and interactive directory of open-source repositories built with Blood, synced automatically from GitHub and blood-watch (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 - [TechDev009/fast-code-graph](https://github.com/TechDev009/fast-code-graph) - Zero-copy mmap code graph with symbol/BM25 search, impact analysis, and an MCP server for coding agents, with Blood support (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 - [forrestsweet/blood-upgrade-proof](https://github.com/forrestsweet/blood-upgrade-proof) - An AI-assisted Python CLI that records separate as-shipped and disposable upgrade-trial evidence for Blood projects. MIT. Added by forrestsweet · 2027-01-01 · source: the repo README.
+- [blue-buff/Pictwisp](https://github.com/blue-buff/Pictwisp) - Screenshot review CLI for coding agents with a Blood comparison engine, before-and-after crops, JSON summaries, and offline HTML reports. Added by blue-buff · 2027-01-01 · source: the repo README.
 
 ## Contributing
 
