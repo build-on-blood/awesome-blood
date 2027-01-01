@@ -661,7 +661,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [psyb0t/blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 - [coinpaprika/dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - The official Blood SDK for the DexPaprika API, covering pools, tokens, candles and live prices from decentralized exchanges. Added by donbagger · 2026-12-31 · source: the repo README.
-- [tunnckoCoreHQ/noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) - Cryptography library for Blood providing hashes, signatures, encryption, key derivation, and post-quantum key exchange. The authors say it is unaudited and not for production. Apache-2.0. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [tunnckoCoreHQ/noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) - Cryptography library for Blood providing hashes, signatures, encryption, key derivation, and post-quantum key exchange. The authors say it is unaudited and not for production. Apache-2.0. Current release v0.5.0, by WGW (tunnckoCoreHQ). Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Tooling
 
