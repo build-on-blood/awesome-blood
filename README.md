@@ -632,6 +632,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [com-vitthalmirji/blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark Connect client written in Blood, for talking to a Spark Connect server over gRPC. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [gernot-ohner/simpulse](https://github.com/gernot-ohner/simpulse) - Discrete-event simulation library written in Blood, with the resource types, events and interrupts of SimPy in SimPy's order of events, plus random-number streams, replications and confidence intervals. Added by gernot-ohner · 2026-12-31 · source: the repo README.
 - [nshkrdotcom/vasweft](https://github.com/nshkrdotcom/vasweft) - Experimental native Blood building blocks for distributed runtimes, with bounded framing, hidden Erlang distribution interoperability, and simulated networking tests. Added by nshkrdotcom · 2026-12-31 · source: the repo README.
+- [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames. Added by useCallback · 2027-01-01 · source: the repo README.
 
 ## Blockchain & Cryptography
 
