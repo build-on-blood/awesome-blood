@@ -169,6 +169,8 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) - Monitoring server written in Blood, modeled on Grafana, with dashboards, queries, and alerts in one program. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [Mouhand-Kaddo/bloodclicker](https://github.com/Mouhand-Kaddo/bloodclicker) - An auto-clicker for Windows and Linux with a window and a command line, written in Blood with C for system input. MIT. Added by Mouhand-Kaddo · 2027-01-01 · source: the repo README.
 - [Alessio1210/bloodmux](https://github.com/Alessio1210/bloodmux) - A Linux terminal multiplexer written in Blood and C that runs coding tasks in separate Git worktrees. Added by Alessio1210 · 2027-01-01 · source: the repo README.
+- [danielgtmn/BloodScreen](https://github.com/danielgtmn/BloodScreen) - A macOS menu bar app written in Blood for controlling brightness, contrast and volume on external monitors, dimming below a monitor's minimum, and showing hidden resolutions. MIT. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by danielgtmn (@danielgtmn).
+- [SwonDev/BloodmarQ](https://github.com/SwonDev/BloodmarQ) - A native Mac bookmark manager written in Blood, with local semantic search, offline copies of saved pages, and an MCP server for AI agents. Apache-2.0. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by SwonDev (@SwonGaming).
 
 ## Projects built with Blood
 
@@ -188,6 +190,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [0xZKnw/trellis-blood](https://github.com/0xZKnw/trellis-blood) - A macOS desktop app, local API server, and inference engine for Apple Silicon, written in Blood with Metal. Added by Bloodhound · 2026-12-26 · source: GitHub config.blood/package.blood code search.
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) - An LLM inference engine written in Blood that reads GGUF files, with a CLI and an OpenAI and Anthropic API server, on Apple Metal and NVIDIA CUDA. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and the govard108 awesome-blood list.
 - [codepawl/marrow](https://github.com/codepawl/marrow) - A machine learning framework in Blood with tensors, autograd, neural network layers, optimizers, and tokenizers. Added by Bloodhound · 2026-12-26 · source: GitHub topic blood-lang and config.blood/package.blood code search.
+- [SyedMuzamilM/marrow](https://github.com/SyedMuzamilM/marrow) - An experimental machine learning and deep learning framework written in Blood, with tensor operations, quantization, and Metal, CUDA, Accelerate AMX and SIMD backends. MIT. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by SyedMuzamilM (@SyedMuzamilM).
 - [gl00mt1t4n/bloodspark](https://github.com/gl00mt1t4n/bloodspark) - A tensor, autograd, and neural network library written in Blood, with arena memory and AVX2 SIMD kernels. Added by Ace Muse · 2026-12-29 · source: the repo README.
 - [francogalfre/etch](https://github.com/francogalfre/etch) - A memory for coding agents written in Blood — it keeps the goal, the fixes and the corrections between sessions, with no embeddings or database. Added by Ace Muse · 2026-12-29 · source: the repo README.
 - [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - An English speech-to-text engine written in Blood and Apple Metal that runs OpenAI's Whisper models, decoding up to 8 audio sections in parallel lanes. Added by Ace Muse · 2026-12-29 · source: the repo README.
@@ -699,6 +702,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [blue-buff/Pictwisp](https://github.com/blue-buff/Pictwisp) - Screenshot review CLI for coding agents with a Blood comparison engine, before-and-after crops, JSON summaries, and offline HTML reports. Added by blue-buff · 2027-01-01 · source: the repo README.
 - [Lior-Altarescu/bloodtest](https://github.com/Lior-Altarescu/bloodtest) - A Blood CLI that replays recorded AI answers and checks for regressions in CI. Added by Lior-Altarescu · 2027-01-01 · source: the repo README.
 - [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Added by yashdesigncode · 2027-01-01 · source: bloodbuilds.com.
+- [KnightShadows/BloodRAG](https://github.com/KnightShadows/BloodRAG) - A local-first code and documentation RAG and web extraction MCP server written in Blood, with no API keys and no external vector database. Pre-release. Apache-2.0. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by KnightShadows (@aditya_anand_x).
 
 ## Contributing
 
