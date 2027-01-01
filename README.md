@@ -171,6 +171,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Alessio1210/bloodmux](https://github.com/Alessio1210/bloodmux) - A Linux terminal multiplexer written in Blood and C that runs coding tasks in separate Git worktrees. Added by Alessio1210 · 2027-01-01 · source: the repo README.
 - [danielgtmn/BloodScreen](https://github.com/danielgtmn/BloodScreen) - A macOS menu bar app written in Blood for controlling brightness, contrast and volume on external monitors, dimming below a monitor's minimum, and showing hidden resolutions. MIT. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by danielgtmn (@danielgtmn).
 - [SwonDev/BloodmarQ](https://github.com/SwonDev/BloodmarQ) - A native Mac bookmark manager written in Blood, with local semantic search, offline copies of saved pages, and an MCP server for AI agents. Apache-2.0. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by SwonDev (@SwonGaming).
+- [Heman10x-NGU/tensorblood](https://github.com/Heman10x-NGU/tensorblood) - A native macOS viewer written in Blood for plotting AI training logs from tfevents, JSONL, Hugging Face trainer state, and CSV files. MIT. Added by BoB Maintainer · 2027-01-01 · source: Ace X replies Jan 1, built by Heman10x-NGU (@heman10x).
 
 ## Projects built with Blood
 
