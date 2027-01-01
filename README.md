@@ -641,6 +641,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ribelo/bwl](https://github.com/ribelo/bwl) - Blood implementation of the Wayland wire protocol, with an XML code generator, a compositor library, and a native Wayland client library. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [gamenerds/blood-webp](https://github.com/gamenerds/blood-webp) - WebP encoder written in Blood, ported from Google libwebp, with single-threaded and multithreaded packages. BSD-3-Clause. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [needle-tools/blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) - Blood packages for reading, editing, validating, compressing, and writing glTF, with separate codecs for 3D model, material, and texture formats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [rishabhx29/serumui](https://github.com/rishabhx29/serumui) - Component library for Blood's native UI package: 151 components, six palettes, shaders, a registry, an agent skill and a browser showcase. Added by rishabhx29 ? 2026-12-31 ? source: the repo README and https://serumbits.pages.dev.
 
 ## Blockchain & Cryptography
 
