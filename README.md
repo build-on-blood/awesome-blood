@@ -714,8 +714,6 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Added by yashdesigncode · 2027-01-01 · source: bloodbuilds.com.
 - [blood.so](https://blood.so/) - Independent directory of Blood projects, packages and tools, tracking 10,999 GitHub repos with project rankings, star history and source checks. Maintained by SupaMakers. Added by Ace Muse · 2027-01-01
 
-- 
-
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
