@@ -177,6 +177,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [sreeprasad/hemokit](https://github.com/sreeprasad/hemokit) - Offline toolbox of 133 PDF, image, audio, privacy, archive, and developer tools built from one `caps: []` Blood core, targeting zero-import WebAssembly (PWA), a native CLI, and a `pkg/ui` desktop app, live at hemokit.sreeprasad-sp.workers.dev. MIT. Added by sreeprasad · 2027-01-01 · source: the repo README.
 - [JoanDuarte/astringent](https://github.com/JoanDuarte/astringent) - A command-line tool for Apple Silicon Macs, written in Blood, that shortens LLM prompts locally with Microsoft's LLMLingua-2 model. MIT. Added by JoanDuarte · 2027-01-01 · source: the repo README.
 
+- [megyland/bloodget](https://github.com/megyland/bloodget) - A Windows app written in Blood that lists, installs, updates and removes packages from WinGet, Scoop, Chocolatey, npm, pip, Cargo and other package managers (MIT). Added by megyland · 2027-01-02 · source: the repo README.
 ## Projects built with Blood
 
 - [PlayzAe/blood-animate](https://github.com/PlayzAe/blood-animate) - 490 animated UI components, 3D scenes, and WGSL shaders for Blood v0.0.28 with live compiled WebAssembly/WebGPU previews and a zero-dependency npx CLI. Added by PlayzAe · 2026-12-31 · source: the repo README.
