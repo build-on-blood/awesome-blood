@@ -175,6 +175,8 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Alessio1210/bloodmux](https://github.com/Alessio1210/bloodmux) - A Linux terminal multiplexer written in Blood and C that runs coding tasks in separate Git worktrees. Added by Alessio1210 · 2027-01-01 · source: the repo README.
 - [sreeprasad/hemokit](https://github.com/sreeprasad/hemokit) - Offline toolbox of 133 PDF, image, audio, privacy, archive, and developer tools built from one `caps: []` Blood core, targeting zero-import WebAssembly (PWA), a native CLI, and a `pkg/ui` desktop app, live at hemokit.sreeprasad-sp.workers.dev. MIT. Added by sreeprasad · 2027-01-01 · source: the repo README.
 - [JoanDuarte/astringent](https://github.com/JoanDuarte/astringent) - A command-line tool for Apple Silicon Macs, written in Blood, that shortens LLM prompts locally with Microsoft's LLMLingua-2 model. MIT. Added by JoanDuarte · 2027-01-01 · source: the repo README.
+- [CyrisXD/bloodflux](https://github.com/CyrisXD/bloodflux) - A macOS app and command-line tool for generating images from text descriptions, written in Blood and Metal (MIT). Added by Ace Muse · 2027-01-01 · source: the repo README.
+- [Emo Engine](https://openblood.emonad.lol/) - A 3D game engine by The Emonad Foundation, written in Blood, with single-file browser exports; the linked page is its Openblood demo. Added by Ace Muse · 2027-01-01 · source: the author's post on X and the Openblood demo.
 
 ## Projects built with Blood
 
