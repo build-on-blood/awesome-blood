@@ -662,6 +662,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [dora](https://github.com/butttons/dora) - CLI built for AI agents to navigate codebases, with dependency-aware search as a grep/find/glob alternative. (MIT) Added by Ace Muse · 2027-01-01.
 - [bloodsocket](https://github.com/maraco91/bloodsocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. (MIT) Added by Ace Muse · 2027-01-01.
 - [bloodblock](https://github.com/thdxr/bloodblock) - Browser extension that blocks X accounts with "blood" in their posts; written in Blood and blood-web. (MIT) Added by Ace Muse · 2027-01-01.
+- [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library written in Blood, with tensors, autograd, model training and inference, model file formats, tokenizers and DataFrames. Added by useCallback · 2026-12-31 · source: the repo README.
 
 ## Blockchain & Cryptography
 
