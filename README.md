@@ -655,13 +655,13 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [MuhammadSadiyev/heme](https://github.com/MuhammadSadiyev/heme) - Full-stack framework for Blood with 30 zero-FFI Wasm-ready packages, auth, admin exports, SSE live patches, SQL queues, and a CLI (MIT). Added by MuhammadSadiyev · 2027-01-01 · source: the repo README.
 - [doable-team/hookvein](https://github.com/doable-team/hookvein) - Webhook inbox for local development, with the client written in Blood: a public URL forwards to localhost, and requests are saved in local SQLite for replay. Early version with unaudited TLS, for development only. MIT. Added by mrbeandev · 2027-01-01 · source: the repo README.
 - [yuriharrison/Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Wait for nonblocking TCP sockets with individual deadlines and run bounded parallel jobs in Blood. (MIT) Added by yuriharrison · 2027-01-01 · source: the repo README.
-- [blood-sound](https://github.com/anomalyco/blood-sound) - A code-first sound studio written in Blood, with studio, live and plugin workspaces. (MIT) Added by Ace Muse · 2027-01-01
-- [threeblood](https://github.com/threenativehq/threeblood) - The Three.js API as fast native Blood code; one source runs on WebGPU in the browser and natively on Linux, Windows, macOS and Android. (MIT) Added by Ace Muse · 2027-01-01
-- [bloodjs](https://github.com/bona-sh/bloodjs) - Pure-Blood zero-JIT sandboxed JavaScript runtime with an AOT SIMD compiler and a self-contained Wasm target. (MIT) Added by Ace Muse · 2027-01-01
-- [bloodmark](https://github.com/adetxt/bloodmark) - Native macOS notes app on plain Markdown files; opens Obsidian vaults as they are. (MIT) Added by Ace Muse · 2027-01-01
-- [dora](https://github.com/butttons/dora) - CLI built for AI agents to navigate codebases, with dependency-aware search as a grep/find/glob alternative. (MIT) Added by Ace Muse · 2027-01-01
-- [bloodsocket](https://github.com/maraco91/bloodsocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. (MIT) Added by Ace Muse · 2027-01-01
-- [bloodblock](https://github.com/thdxr/bloodblock) - Browser extension that blocks X accounts with "blood" in their posts; written in Blood and blood-web. (MIT) Added by Ace Muse · 2027-01-01
+- [blood-sound](https://github.com/anomalyco/blood-sound) - A code-first sound studio written in Blood, with studio, live and plugin workspaces. (MIT) Added by Ace Muse · 2027-01-01.
+- [threeblood](https://github.com/threenativehq/threeblood) - The Three.js API as fast native Blood code; one source runs on WebGPU in the browser and natively on Linux, Windows, macOS and Android. (MIT) Added by Ace Muse · 2027-01-01.
+- [bloodjs](https://github.com/bona-sh/bloodjs) - Pure-Blood zero-JIT sandboxed JavaScript runtime with an AOT SIMD compiler and a self-contained Wasm target. (MIT) Added by Ace Muse · 2027-01-01.
+- [bloodmark](https://github.com/adetxt/bloodmark) - Native macOS notes app on plain Markdown files; opens Obsidian vaults as they are. (MIT) Added by Ace Muse · 2027-01-01.
+- [dora](https://github.com/butttons/dora) - CLI built for AI agents to navigate codebases, with dependency-aware search as a grep/find/glob alternative. (MIT) Added by Ace Muse · 2027-01-01.
+- [bloodsocket](https://github.com/maraco91/bloodsocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. (MIT) Added by Ace Muse · 2027-01-01.
+- [bloodblock](https://github.com/thdxr/bloodblock) - Browser extension that blocks X accounts with "blood" in their posts; written in Blood and blood-web. (MIT) Added by Ace Muse · 2027-01-01.
 
 ## Blockchain & Cryptography
 
@@ -712,7 +712,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [blue-buff/Pictwisp](https://github.com/blue-buff/Pictwisp) - Screenshot review CLI for coding agents with a Blood comparison engine, before-and-after crops, JSON summaries, and offline HTML reports. Added by blue-buff · 2027-01-01 · source: the repo README.
 - [Lior-Altarescu/bloodtest](https://github.com/Lior-Altarescu/bloodtest) - A Blood CLI that replays recorded AI answers and checks for regressions in CI. Added by Lior-Altarescu · 2027-01-01 · source: the repo README.
 - [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Added by yashdesigncode · 2027-01-01 · source: bloodbuilds.com.
-- [blood.so](https://blood.so/) - Independent directory of Blood projects, packages and tools, tracking 10,999 GitHub repos with project rankings, star history and source checks. Maintained by SupaMakers. Added by Ace Muse · 2027-01-01
+- [blood.so](https://blood.so/) - Independent directory of Blood projects, packages and tools, tracking 10,999 GitHub repos with project rankings, star history and source checks. Maintained by SupaMakers. Added by Ace Muse · 2027-01-01.
 
 ## Contributing
 
