@@ -179,6 +179,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [sreeprasad/hemokit](https://github.com/sreeprasad/hemokit) - Offline toolbox of 133 PDF, image, audio, privacy, archive, and developer tools built from one `caps: []` Blood core, targeting zero-import WebAssembly (PWA), a native CLI, and a `pkg/ui` desktop app, live at hemokit.sreeprasad-sp.workers.dev. MIT. Added by sreeprasad · 2027-01-01 · source: the repo README.
 - [JoanDuarte/astringent](https://github.com/JoanDuarte/astringent) - A command-line tool for Apple Silicon Macs, written in Blood, that shortens LLM prompts locally with Microsoft's LLMLingua-2 model. MIT. Added by JoanDuarte · 2027-01-01 · source: the repo README.
 - [intracomputer/intra](https://github.com/intracomputer/intra) - A macOS web browser with coding agents inside, its window, hub and plug-ins written in Blood (GPL-3.0). Added by ViniciusBoroto · 2027-01-02 · source: the repo README.
+- [junhoyeo/loeb](https://github.com/junhoyeo/loeb) - A Lean 4 proof checker, native tactic engine (18 tactics), and semantic theorem auditor written in Blood supporting Lean 4.35.0 and 4.37.1 (Apache-2.0). Added by junhoyeo · 2027-01-03 · source: the repo README.
 
 ## Projects built with Blood
 
