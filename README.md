@@ -667,6 +667,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [bloodsocket](https://github.com/maraco91/bloodsocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. (MIT) Added by Ace Muse · 2027-01-01.
 - [bloodblock](https://github.com/thdxr/bloodblock) - Browser extension that blocks X accounts with "blood" in their posts; written in Blood and blood-web. (MIT) Added by Ace Muse · 2027-01-01.
 - [ctrlaltship/plasmaflow](https://github.com/ctrlaltship/plasmaflow) - Durable workflow SDK and runtime written in Blood with typed steps, timers and approval requests (MIT). Added by cristipufu · 2027-01-02 · source: the repo README.
+- [0motionguy/coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly. (MIT) Added by 0motionguy · 2027-01-02 · source: the repo README.
 
 ## Blockchain & Cryptography
 
