@@ -1,6 +1,8 @@
 {
   "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
   "verified_links": [
+    "https://github.com/Lior-Altarescu/bloodtest",
+    "https://github.com/Alessio1210/bloodmux",
     "https://github.com/Archee-Studio/cadaver",
     "https://github.com/zupolgec/bloodspanso",
     "https://github.com/anomalyco/blood",
@@ -39,6 +41,7 @@
     "https://github.com/context-dot-dev/blood-browser",
     "https://github.com/raihankhan-rk/bloodwright",
     "https://github.com/anomalyco/bloodshot",
+    "https://github.com/jardous/bloodshot-e36",
     "https://github.com/ItIsCuthNotCup/bloodbag",
     "https://github.com/ohernandezdev/pdfblood",
     "https://github.com/elberacasa/llama.blood",
@@ -341,6 +344,7 @@
     "https://github.com/matholamew/macrophage",
     "https://github.com/nodetool-ai/retake",
     "https://github.com/terramike/blood10do",
+    "https://github.com/LordEmonad/Blood-Machine",
     "https://github.com/elcoosp/fibrine",
     "https://github.com/elcoosp/trabecule",
     "https://github.com/elcoosp/aorte",
@@ -591,6 +595,7 @@
     "https://github.com/bernaferrari/R-blood",
     "https://github.com/bernaferrari/bloodwire",
     "https://github.com/ogentoai/bloodstat",
+    "https://github.com/LordEmonad/monocyte",
     "https://github.com/scadoshi/bloodtrail",
     "https://github.com/metruzanca/killcam",
     "https://github.com/Spe1977/BloodClock",
@@ -629,7 +634,21 @@
     "https://github.com/TechDev009/fast-code-graph",
     "https://github.com/PlayzAe/blood-animate",
     "https://github.com/chungjung-d/blood-map",
-    "https://github.com/MuhammadSadiyev/heme"
+    "https://github.com/MuhammadSadiyev/heme",
+    "https://github.com/blue-buff/Pictwisp",
+    "https://github.com/doable-team/hookvein",
+    "https://github.com/sreeprasad/hemokit",
+    "https://github.com/JoanDuarte/astringent",
+    "https://bloodbuilds.com",
+        "https://github.com/yuriharrison/Tokiobleeds",
+"https://blood.so/",
+"https://github.com/anomalyco/blood-sound",
+"https://github.com/threenativehq/threeblood",
+"https://github.com/bona-sh/bloodjs",
+"https://github.com/adetxt/bloodmark",
+"https://github.com/butttons/dora",
+"https://github.com/maraco91/bloodsocket",
+"https://github.com/thdxr/bloodblock"
   ],
   "staged_not_yet_published": []
 }
