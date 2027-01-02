@@ -18,4 +18,4 @@
 3. Open a pull request against `main`. A maintainer opens each new link before merging.
 4. If the checker fails, its message names the file and the line — fix it and push again. Stuck? Ask in the pull request comments; a maintainer will help.
 
-Organization-wide rules: [ORG-RULES.md](https://github.com/build-on-blood/.github).
+Organization-wide rules: [ORG-RULES.md](https://github.com/build-on-blood/.github/blob/main/ORG-RULES.md).
