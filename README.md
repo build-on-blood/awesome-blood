@@ -178,6 +178,9 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Alessio1210/bloodmux](https://github.com/Alessio1210/bloodmux) - A Linux terminal multiplexer written in Blood and C that runs coding tasks in separate Git worktrees. Added by Alessio1210 · 2027-01-01 · source: the repo README.
 - [sreeprasad/hemokit](https://github.com/sreeprasad/hemokit) - Offline toolbox of 133 PDF, image, audio, privacy, archive, and developer tools built from one `caps: []` Blood core, targeting zero-import WebAssembly (PWA), a native CLI, and a `pkg/ui` desktop app, live at hemokit.sreeprasad-sp.workers.dev. MIT. Added by sreeprasad · 2027-01-01 · source: the repo README.
 - [JoanDuarte/astringent](https://github.com/JoanDuarte/astringent) - A command-line tool for Apple Silicon Macs, written in Blood, that shortens LLM prompts locally with Microsoft's LLMLingua-2 model. MIT. Added by JoanDuarte · 2027-01-01 · source: the repo README.
+- [tedin7/chiaro](https://github.com/tedin7/chiaro) - Offline 99-language voice-note transcriber and auto-translator app for Android written in Blood, using pure-Blood Whisper inference (phonema) (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/ottagono](https://github.com/tedin7/ottagono) - GitHub client for Android written in Blood, with ETag caching, unified diffs, Actions CI views, and deep links (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/polso](https://github.com/tedin7/polso) - Interactive terminal process viewer for Linux written in Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
 
 ## Projects built with Blood
 
@@ -667,6 +670,36 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [bloodsocket](https://github.com/maraco91/bloodsocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. (MIT) Added by Ace Muse · 2027-01-01.
 - [bloodblock](https://github.com/thdxr/bloodblock) - Browser extension that blocks X accounts with "blood" in their posts; written in Blood and blood-web. (MIT) Added by Ace Muse · 2027-01-01.
 - [ctrlaltship/plasmaflow](https://github.com/ctrlaltship/plasmaflow) - Durable workflow SDK and runtime written in Blood with typed steps, timers and approval requests (MIT). Added by cristipufu · 2027-01-02 · source: the repo README.
+- [tedin7/accento](https://github.com/tedin7/accento) - Unicode NFD canonical decomposition and accent-insensitive text folding library for Blood with no external dependencies (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/bussola](https://github.com/tedin7/bussola) - Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH query builder, and SPF, DMARC, and DKIM diagnostic engine with a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/calco](https://github.com/tedin7/calco) - Pure-Blood technical and legacy format toolkit for DXF, binary/ASCII STL, Wavefront OBJ, dBASE DBF, and RTF with a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/capsula](https://github.com/tedin7/capsula) - Linux mount-namespace (open_tree, move_mount, mount_setattr), privilege-drop, and clean execve enclosure bindings for Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/ceralacca](https://github.com/tedin7/ceralacca) - Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with a WebAssembly target; structural inspection only, without cryptographic verification (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/corrente](https://github.com/tedin7/corrente) - Pure-Blood Miniflux v1 REST API client built on Blood's http.Client service seam (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/lastra](https://github.com/tedin7/lastra) - Pure-Blood DICOM Part 10 reader, Window/Level RGBA8 renderer, and PHI anonymizer with a WebAssembly target; not a medical device (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/libretto](https://github.com/tedin7/libretto) - Pure-Blood EPUB 2.0/3.0 builder, inspector, and Markdown-to-EPUB converter (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/midollo](https://github.com/tedin7/midollo) - Freestanding Blood packages and a compile-time kernel verification SDK (kblood-compile) targeting AArch64 Linux kernel integration (vmlinux) (MIT); linux-glue/ is GPL-2.0-only. Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/monocle](https://github.com/tedin7/monocle) - Pure-Blood zero-capability client and protocol library for Left to Solve, LTS Wiki, and the Medicine Rare Diseases knowledge graph (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/monolito](https://github.com/tedin7/monolito) - Pure-Blood MongoDB wire-protocol client and BSON 1.1 library; uses SCRAM authentication without TLS (private-network use) (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/netexpress](https://github.com/tedin7/netexpress) - Pure-Blood library and CLI that reads NeTEx public transport timetables and writes them as GTFS (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/parity](https://github.com/tedin7/parity) - Pure-Blood component-by-component UI visual and design-token parity audit library (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/passaporto](https://github.com/tedin7/passaporto) - Pure-Blood Google OAuth 2.0 Authorization Code with PKCE (S256), signed transaction and session cookies, and strict JSON parsing library (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/pellicola](https://github.com/tedin7/pellicola) - Pure-Blood EXIF, IPTC, and XMP metadata inspector and lossless metadata stripper for JPEG, PNG, and WebP with a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/pgcblock](https://github.com/tedin7/pgcblock) - Pure-Blood columnar micro-block codec (BCBLK2) for PostgreSQL STORAGE EXTERNAL slicing and 128-bit additive BLAKE3 multiset hashing (H128) (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/phonema](https://github.com/tedin7/phonema) - Pure-Blood Whisper GGML speech-to-text inference engine and Q4_0 mixed-precision model shrinker with zero FFI and zero host I/O (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/phonema-mic](https://github.com/tedin7/phonema-mic) - Glue package connecting mic (anartz) and phonema (Whisper speech-to-text) in pure Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/pinch](https://github.com/tedin7/pinch) - Pure-Blood exact rational interval arithmetic, polynomial, and claim-verification library (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/setaccio-html](https://github.com/tedin7/setaccio-html) - Pure-Blood zero-capability deterministic HTML-to-Markdown, main-content, table, and metadata extractor with no dependencies (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/sigillo](https://github.com/tedin7/sigillo) - Linux Landlock LSM (ABI v1–v6) process-sealing bindings for Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/sillaba](https://github.com/tedin7/sillaba) - Pure-Blood zero-capability SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5, and BGE-M3 (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/soglia](https://github.com/tedin7/soglia) - Pure-Blood zero-I/O speech gate, pre-roll ring buffer, and fuzzy Italian/English wake-word matcher (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/sonora](https://github.com/tedin7/sonora) - Pure-Blood zero-I/O Gemini Live API wire codec, Hibernate/Resume state machine, and budget meter (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/squillo](https://github.com/tedin7/squillo) - Pure-Blood Web Push library implementing RFC 8291 (aes128gcm) and RFC 8292 (VAPID) (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/striscia](https://github.com/tedin7/striscia) - Pure-Blood EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 barcode encoder with SVG and bitmap output and a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/torchio](https://github.com/tedin7/torchio) - Pure-Blood PDF 1.7 writer, WinAnsi Italian accents, lossless MediaBox crop, metadata stripper, and ToUnicode CMap decoder with a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/tratto](https://github.com/tedin7/tratto) - Pure-Blood raster-to-SVG and ASCII DXF contour vectorizer with median-cut quantization, RDP simplification, cubic Bezier smoothing, and a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/valet](https://github.com/tedin7/valet) - Pure-Blood zero-capability Google Colab GPU allocation and anti-orphan reconciliation state machine library (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/vetro](https://github.com/tedin7/vetro) - Pure-Blood SSR web design system library with WCAG light/dark themes, XSS-safe components, and GuideSpec HTML and JSON-LD helpers (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
 
 ## Blockchain & Cryptography
 
@@ -680,6 +713,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [psyb0t/blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 - [coinpaprika/dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - The official Blood SDK for the DexPaprika API, covering pools, tokens, candles and live prices from decentralized exchanges. Added by donbagger · 2026-12-31 · source: the repo README.
 - [tunnckoCoreHQ/noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) - Cryptography library for Blood providing hashes, signatures, encryption, key derivation, and post-quantum key exchange. The authors say it is unaudited and not for production. Apache-2.0. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [tedin7/argine](https://github.com/tedin7/argine) - Pure-Blood ALTCHA-compatible SHA-256 proof-of-work challenge generator, solver, and constant-time verifier with a WebAssembly target (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
 
 ## Tooling
 
@@ -718,6 +752,13 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [Lior-Altarescu/bloodtest](https://github.com/Lior-Altarescu/bloodtest) - A Blood CLI that replays recorded AI answers and checks for regressions in CI. Added by Lior-Altarescu · 2027-01-01 · source: the repo README.
 - [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Added by yashdesigncode · 2027-01-01 · source: bloodbuilds.com.
 - [blood.so](https://blood.so/) - Independent directory of Blood projects, packages and tools, tracking 10,999 GitHub repos with project rankings, star history and source checks. Maintained by SupaMakers. Added by Ace Muse · 2027-01-01.
+- [tedin7/clotwall](https://github.com/tedin7/clotwall) - Intrusion-prevention daemon written in Blood using a linear-time DFA matcher and atomic kernel nftables interval sets (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/ksearch](https://github.com/tedin7/ksearch) - Full-text Markdown search engine and interactive knowledge-graph HTTP server written in Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/mrouter](https://github.com/tedin7/mrouter) - Multi-port LoRA-switching HTTP/1.1 LLM router and non-blocking epoll TCP port forwarder written in Blood (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/pharos](https://github.com/tedin7/pharos) - Lighthouse-compatible web performance and accessibility audit CLI written in Blood, with a Lantern DAG simulator, WebAssembly core, and MCP mode (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/sonda](https://github.com/tedin7/sonda) - Multi-protocol healthcheck prober CLI and daemon written in Blood supporting HTTP, TCP, Redis, PostgreSQL, and MongoDB (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/stallwatch](https://github.com/tedin7/stallwatch) - Progress-aware Linux process supervisor, stall detector, and pre-kill diagnostic CLI written in Blood for CI and coding agents (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
+- [tedin7/tardigrade](https://github.com/tedin7/tardigrade) - Read-only SSH slow-query and slow-page monitor written in Blood for PostgreSQL, ClickHouse, MongoDB, and Redis (MIT). Added by tedin7 · 2027-01-01 · source: repository README.
 
 ## Contributing
 
