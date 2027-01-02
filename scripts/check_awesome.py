@@ -4,6 +4,9 @@
 Offline checks (default):
   - starts with a top-level heading and has a Contents section
   - every list entry matches: - [name](https://...) - Description.
+  - malformed or quoted entry-like bullets cannot escape row validation
+  - Contents anchors must point to real headings outside fenced examples
+  - verified-link array contains unique exact URL strings
   - every link uses https and has no duplicates, tracking parameters, or shorteners
   - every link is in the verified allowlist (links.json), so unverified links fail closed
   - every Contents entry points to an existing heading
@@ -28,6 +31,17 @@ ALLOWLIST = ROOT / "links.json"
 
 ENTRY = re.compile(r"^- \[([^\]]+)\]\(([^)]+)\) - (.+)$")
 LINK = re.compile(r"\]\(([^)]+)\)")
+# Recognize the start of an apparent Markdown list entry even when the
+# required flat "- [" prefix was damaged. A nested descriptive note such as
+# "  - **Label** (link)" is not a catalogue row. Do not normalize it into one.
+ENTRY_LIKE = re.compile(r"^[ \t]*(?:(?:[-+*]|\d+[.)])[ \t]*)+\[")
+FENCE = re.compile(r"^[ ]{0,3}(`{3,}|~{3,})(.*)$")
+NON_LIST_SECTIONS = {"Contributing", "License"}
+# Bounded Markdown grammar: direct entry-shaped lists inside quotes are
+# ambiguous in catalogue sections. Descriptive quotes and literal examples
+# in the documented non-list sections are not catalogue entries.
+QUOTED_ENTRY_LIKE = re.compile(r"^[ \t]*(?:>[ \t]*)+(?:(?:[-+*]|\d+[.)])[ \t]*)+\[")
+ATX_HEADING = re.compile(r"^#{1,6}[ \t]+(.+)$")
 # Privacy patterns are stored hex-encoded so this checker does not itself contain the strings it screens for.
 BANNED = [bytes.fromhex(h).decode("utf-8") for h in [
     "5c627a65655c62",
@@ -62,36 +76,79 @@ def main() -> int:
     text = README.read_text(encoding="utf-8")
     lines = text.splitlines()
     allow_doc = json.loads(ALLOWLIST.read_text(encoding="utf-8"))
-    allowed = set(allow_doc["verified_links"])
+    verified_links = allow_doc["verified_links"]
+    if not isinstance(verified_links, list) or not all(
+        isinstance(url, str) for url in verified_links
+    ):
+        print("ERROR: verified_links must be an array of URL strings")
+        print("FAIL (1 errors)")
+        return 1
+    allowed = set(verified_links)
+    if len(verified_links) != len(allowed):
+        errors.append("duplicate exact URL in verified_links")
     staged = set(allow_doc.get("staged_not_yet_published", []))
 
     if not lines or not lines[0].startswith("# "):
         errors.append("README.md must start with a top-level '# ' heading")
 
-    headings = {slug(l.lstrip("#")) for l in lines if l.startswith("#")}
+    headings: set[str] = set()
+    contents_targets: list[tuple[int, str]] = []
     in_contents = False
+    section = ""
+    # Track every fenced block, without treating its headings as section
+    # changes. Only documented non-list contexts can contain entry-shaped
+    # examples; elsewhere that shape is ambiguous and fails closed.
+    # Link and privacy checks still apply inside examples.
+    literal_fence: tuple[str, int, bool] | None = None
+    entry_urls: list[str] = []
     entries = 0
     seen: dict[str, int] = {}
     external: list[str] = []
 
     for n, line in enumerate(lines, 1):
-        if line.startswith("## "):
-            in_contents = line[3:].strip() == "Contents"
-            continue
-        if in_contents and line.startswith("- "):
+        literal = literal_fence is not None
+        f = FENCE.match(line)
+        if literal_fence is not None:
+            marker, length, examples_allowed = literal_fence
+            if (f and f.group(1)[0] == marker and len(f.group(1)) >= length
+                    and not f.group(2).strip()):
+                literal_fence = None
+            elif not examples_allowed and (ENTRY_LIKE.match(line) or QUOTED_ENTRY_LIKE.match(line)):
+                errors.append(f"line {n}: ambiguous catalogue bullet inside fenced block")
+        elif f:
+            literal_fence = (f.group(1)[0], len(f.group(1)), section in NON_LIST_SECTIONS)
+            literal = True
+        else:
+            heading = ATX_HEADING.match(line)
+            if heading:
+                headings.add(slug(heading.group(1)))
+            if line.startswith("## "):
+                section = line[3:].strip()
+                in_contents = section == "Contents"
+                continue
+
+        if (not literal and QUOTED_ENTRY_LIKE.match(line)
+                and section not in NON_LIST_SECTIONS):
+            errors.append(f"line {n}: ambiguous quoted catalogue bullet; expected a flat unquoted entry")
+        if not literal and in_contents and ENTRY_LIKE.match(line) and not line.startswith("- "):
+            errors.append(f"line {n}: malformed Contents bullet; expected a flat '- [label](#heading)'")
+        if not literal and in_contents and line.startswith("- "):
             m = re.match(r"^- \[([^\]]+)\]\(#([^)]+)\)$", line)
             if not m:
                 errors.append(f"line {n}: malformed Contents entry: {line}")
-            elif m.group(2) not in headings:
-                errors.append(f"line {n}: Contents points to missing heading #{m.group(2)}")
+            else:
+                contents_targets.append((n, m.group(2)))
             continue
-        if line.startswith("- ["):
+        if not literal and ENTRY_LIKE.match(line) and not line.startswith("- ["):
+            errors.append(f"line {n}: malformed catalogue bullet; expected a flat '- [name](https://...) - Description.'")
+        if not literal and line.startswith("- ["):
             m = ENTRY.match(line)
             if not m:
                 errors.append(f"line {n}: entry does not match '- [name](https://...) - Description.': {line}")
                 continue
             entries += 1
             url = m.group(2)
+            entry_urls.append(url)
             desc = m.group(3)
             if not desc.endswith("."):
                 errors.append(f"line {n}: description must end with a period")
@@ -112,8 +169,17 @@ def main() -> int:
                 external.append(url)
             seen[url] = seen.get(url, 0) + 1
 
-    # Duplicates among list entries only (navigation links may repeat).
-    entry_urls = [ENTRY.match(l).group(2) for l in lines if l.startswith("- [") and ENTRY.match(l)]
+    if literal_fence is not None:
+        errors.append("unclosed fenced block")
+    # Targets may occur after Contents. Collect only real ATX headings
+    # from outside fenced blocks, then check the full list once.
+    for n, target in contents_targets:
+        if target not in headings:
+            errors.append(f"line {n}: Contents points to missing heading #{target}")
+
+    # Count and compare the exact rows recognized above, not a second
+    # context-free regex pass that can disagree with the entry count.
+    # Navigation, nested descriptive notes and literal examples are not rows.
     for url in sorted(set(entry_urls)):
         if entry_urls.count(url) > 1:
             errors.append(f"duplicate entry link: {url}")
@@ -147,6 +213,8 @@ def main() -> int:
 
     print(f"entries: {entries}")
     print(f"distinct links: {len(external)}")
+    print(f"verified links: {len(verified_links)}")
+    print(f"unique verified links: {len(allowed)}")
     for url in external:
         print(f"  {'allowlisted' if url in allowed else 'NOT ALLOWLISTED'}  {url}")
     for url, status in online_results:
